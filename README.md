@@ -7,13 +7,15 @@ A *Slime Rancher 2* mod that adds multiple new teleporter colors, with their blu
 ## Teleporters
 Every teleporter works like the game's own two-way teleporters. Buy its blueprint in the shop, then craft a pair from its recipe.
 
-| Teleporter | Blueprint       | Recipe                                                                                                             |
-|------------|-----------------|--------------------------------------------------------------------------------------------------------------------|
-| Maroon     | 6000 Newbucks   | 30 Batty Plorts, 20 Wild Honey, 10 Jellystone, 10 Aqua Glass, 1 Sun Sap, 6000 Newbucks                             |
-| Cyan       | 6000 Newbucks   | 30 Puddle Plorts, 20 Aqua Glass, 10 Jellystone, 10 Lava Dust, 3 Royal Jelly, 6000 Newbucks                         |
-| White      | 6000 Newbucks   | 30 Fire Plorts, 20 Magma Combs, 10 Silky Sand, 10 Primordy Oil, 1 Strange Diamond, 6000 Newbucks                   |
-| Silver     | 6000 Newbucks   | 30 Pink Plorts, 20 Tin Petals, 10 Gold Plorts, 10 Strange Diamonds, 10 Sloomber Plorts, 6000 Newbucks              |
-| Purpur     | 6000 Newbucks   | 30 Batty Plorts, 30 Tabby Plorts, 10 Royal Jelly, 10 Deep Brine, 10 Buzz Wax, 10 Perfect Snowflakes, 6000 Newbucks |
+| Teleporter    | Blueprint     | Recipe                                                                                                |
+|---------------|---------------|-------------------------------------------------------------------------------------------------------|
+| Maroon        | 6000 Newbucks | 30 Batty Plorts, 20 Wild Honey, 10 Jellystone, 10 Aqua Glass, 1 Sun Sap, 6000 Newbucks                |
+| Sapphire Blue | 6000 Newbucks | 40 Rock Plorts, 30 Crystal Plorts, 15 Slime Fossils, 10 Aqua Glass, 3 Royal Jelly, 6000 Newbucks      |
+| White         | 6000 Newbucks | 30 Fire Plorts, 20 Magma Combs, 10 Silky Sand, 10 Primordy Oil, 1 Strange Diamond, 6000 Newbucks     |
+| Yolky         | 6000 Newbucks | 30 Yolky Plorts, 20 Magma Combs, 20 Hyper Plorts, 10 Jellystone, 1 Strange Diamond, 6000 Newbucks     |
+| Silver        | 6000 Newbucks | 30 Pink Plorts, 20 Tin Petals, 10 Gold Plorts, 10 Strange Diamonds, 10 Sloomber Plorts, 6000 Newbucks |
+| Purpur        | 6000 Newbucks | 30 Batty Plorts, 10 Royal Jelly, 10 Deep Brine, 10 Buzz Wax, 10 Perfect Snowflakes, 6000 Newbucks     |
+| Mint          | 6000 Newbucks | 30 Honey Plorts, 20 Aqua Glass, 20 Deep Brine, 10 Angler Plorts, 1 Sun Sap, 6000 Newbucks             |
 
 ## Languages
 * English

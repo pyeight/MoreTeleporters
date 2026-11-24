@@ -36,6 +36,8 @@ internal static class Teleporters
     
     private const float AccentHueRange = 0.08f;
 
+    private const int MaxRecipeItems = 5;
+
 
     private static readonly Teleporter[] All =
     {
@@ -58,19 +60,19 @@ internal static class Teleporters
         },
         new()
         {
-            Name   = "Cyan",
+            Name   = "Sapphire",
             Price  = 6000,
-            Icon   = "26CCE6",
-            Shadow = "054D66",
-            Body   = "33C7DB",
-            Trim   = "0F384D",
+            Icon   = "130F96",
+            Shadow = "080640",
+            Body   = "130F96",
+            Trim   = "0B0A38",
             Recipe =
             {
-                ["PuddlePlort"]     = 30,
-                ["AquaGlassCraft"]  = 20,
-                ["JellystoneCraft"] = 10,
-                ["LavaDustCraft"]   = 10,
-                ["RoyalJellyCraft"] = 3
+                ["RockPlort"]        = 40,
+                ["CrystalPlort"]     = 30,
+                ["SlimeFossilCraft"] = 15,
+                ["AquaGlassCraft"]   = 10,
+                ["RoyalJellyCraft"]  = 3
             }
         },
         new()
@@ -87,6 +89,23 @@ internal static class Teleporters
                 ["MagmaCombCraft"]      = 20,
                 ["SilkySandCraft"]      = 10,
                 ["PrimordyOilCraft"]    = 10,
+                ["StrangeDiamondCraft"] = 1
+            }
+        },
+        new()
+        {
+            Name   = "Yolky",
+            Price  = 6000,
+            Icon   = "FFAE3B",
+            Shadow = "8A4A0A",
+            Body   = "FFAE3B",
+            Trim   = "5C330F",
+            Recipe =
+            {
+                ["YolkyPlort"]          = 30,
+                ["MagmaCombCraft"]      = 20,
+                ["HyperPlort"]          = 20,
+                ["JellystoneCraft"]     = 10,
                 ["StrangeDiamondCraft"] = 1
             }
         },
@@ -119,11 +138,27 @@ internal static class Teleporters
             Recipe =
             {
                 ["BattyPlort"]            = 30,
-                ["TabbyPlort"]            = 30,
                 ["RoyalJellyCraft"]       = 10,
                 ["DeepBrineCraft"]        = 10,
                 ["BuzzWaxCraft"]          = 10,
                 ["PerfectSnowflakeCraft"] = 10
+            }
+        },
+        new()
+        {
+            Name   = "Mint",
+            Price  = 6000,
+            Icon   = "8CFF94",
+            Shadow = "1A6B33",
+            Body   = "8CFF94",
+            Trim   = "14402A",
+            Recipe =
+            {
+                ["HoneyPlort"]     = 30,
+                ["AquaGlassCraft"] = 20,
+                ["DeepBrineCraft"] = 20,
+                ["AnglerPlort"]    = 10,
+                ["SunSapCraft"]    = 1
             }
         }
     };
@@ -215,6 +250,9 @@ internal static class Teleporters
             else
                 Main.Log.Warning($"The {teleporter.Name} teleporter's recipe needs '{name}', which doesn't exist");
         }
+
+        if (recipe.Count > MaxRecipeItems)
+            Main.Log.Error($"The {teleporter.Name} teleporter's recipe has {recipe.Count} items, but the fabricator only fits {MaxRecipeItems}");
 
         return recipe.ToArray();
     }
