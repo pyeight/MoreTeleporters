@@ -36,9 +36,6 @@ internal static class Teleporters
     
     private const float AccentHueRange = 0.08f;
 
-    private const int MaxRecipeItems = 5;
-
-
     private static readonly Teleporter[] All =
     {
         new()
@@ -250,9 +247,6 @@ internal static class Teleporters
             else
                 Main.Log.Warning($"The {teleporter.Name} teleporter's recipe needs '{name}', which doesn't exist");
         }
-
-        if (recipe.Count > MaxRecipeItems)
-            Main.Log.Error($"The {teleporter.Name} teleporter's recipe has {recipe.Count} items, but the fabricator only fits {MaxRecipeItems}");
 
         return recipe.ToArray();
     }
