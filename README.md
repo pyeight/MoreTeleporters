@@ -25,7 +25,7 @@ The names follow the game language, unsupported languages fall back to English.
 
 ## Requirements
 * *Slime Rancher 2* **1.3.0** (newer versions show a warning and may still work, older ones are not supported)
-* [MelonLoader](https://github.com/LavaGang/MelonLoader.Installer/releases/latest)
+* [MelonLoader](https://github.com/LavaGang/MelonLoader.Installer/releases/latest) **0.7.5** or newer.
 * [Starlight](https://www.nexusmods.com/slimerancher2/mods/60) **5.0.0** or newer
 
 ## Installation
